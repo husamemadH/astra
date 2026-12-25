@@ -48,7 +48,7 @@ java -jar target/astra.jar benchmark --config experiments/smoke.json --output "$
 Open the printed `report.html` path in a browser. Each run gets its own directory, so you can repeat the command after a rehearsal. Use the [saved measurements](docs/RESULTS.md) to present the scaling results and the smoke run to demonstrate the workflow. Use `experiments/default.json` for longer repeated trials. The output includes raw CSV samples, JSON configuration and summaries, per-process logs, and standalone SVG charts in an HTML report.
 
 - [Study guide](docs/STUDY_GUIDE.md): the reading order and exercises.
-- [Architecture](docs/ARCHITECTURE.md): how one request moves through the system.
+- [Architecture](docs/ARCHITECTURE.md): diagrams of request flow, scheduling, connection lifecycle, and benchmark orchestration.
 - [CLI reference](docs/CLI.md): every option, result format, and experiment controls.
 - [Measured results](docs/RESULTS.md): 177 saved trials, CPU-capacity control, pipelining comparison, and limitations.
 - [Requirement map](docs/REQUIREMENTS.md): where each source requirement is implemented and tested.
